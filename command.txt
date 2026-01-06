@@ -1,0 +1,8 @@
+Day 1:
+-pwd ->shows current directory
+-ls -> lists files/folders
+-cd-> change directory
+-mkdir -> create folder
+-touch -> create a new file
+-echo -> adds more to already created file
+-chmod -> gives permission

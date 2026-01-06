@@ -1,0 +1,8 @@
+ls
+chmod
+chmod
+ls -la
+chmod
+grep failed access.log
+ps aux | grep python
+chmod
